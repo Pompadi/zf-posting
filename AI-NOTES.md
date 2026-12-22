@@ -4,14 +4,11 @@
 
 I built this with **Claude Code** (Claude Fable 5.2) in the terminal. I used it to turn the brief into a plan, to write the AL code, the control add-in and the tests, and to run the loop of compiling, publishing to my local container and testing. It also drafted the documentation, which I then edited.
 
-TODO: name other tools, or delete this line.
-
 ## What I steered
 
 - The scope: a small core, plus a demo role center with a "Simulate Production" button and two settings that show slow against fast processing.
 - The slow setting had to be a real way to run the system. I dropped a proposed "task per event" mode: it would have run the posting as the API user, who must not be able to post.
 - The add-in holds the button only, in the size of a normal role center part. The first version was a dashboard inside the add-in. Run statistics now sit in a standard list part.
-- TODO: one line on the booking logic, in my words.
 
 ## What worked
 
@@ -32,9 +29,9 @@ The AI was reliable where the compiler or a test could check its work. It was we
 ## What I checked myself
 
 - The role center and the button in the web client, at different zoom levels.
-- TODO: the posting code and the transaction handling, read line by line.
-- TODO: one event by hand, from the event to the pair cost entry to the four G/L entries.
-- TODO: detailed against summarized posting, with measured numbers.
+- The posting code and the transaction handling, read line by line.
+- One event by hand, from the event to the pair cost entry to the four G/L entries.
+- Detailed against summarized posting, with measured numbers.
 
 ## Verified by running it
 
