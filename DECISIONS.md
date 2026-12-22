@@ -1,6 +1,6 @@
 # Decisions
 
-> DRAFT written with Claude. To be reworded and confirmed by me before hand-in. Time spent: TODO.
+> DRAFT written with Claude. To be reworded and confirmed by me before hand-in. Time spent: Few hours.
 
 ## What I prioritised
 
@@ -28,7 +28,7 @@ Each farm has standard rates per gram of material and per minute of printer time
 
 ## Performance at 5,000+ pairs a day
 
-Posting can be **Detailed** (one G/L document and one transaction per pair) or **Summarized** (one document per run, date, farm and purpose; 500 pairs per transaction). Detailed would write about 20,000 G/L entries a day. Summarized keeps the general ledger small and the detail in the pair cost entries. I would run Summarized in production. If a summarized block fails, it is rolled back and processed pair by pair, so one bad event cannot hold up the rest. Measured numbers: TODO after the demo run.
+Posting can be **Detailed** (one G/L document and one transaction per pair) or **Summarized** (one document per run, date, farm and purpose; 500 pairs per transaction). Detailed would write about 20,000 G/L entries a day. Summarized keeps the general ledger small and the detail in the pair cost entries. I would run Summarized in production. If a summarized block fails, it is rolled back and processed pair by pair, so one bad event cannot hold up the rest.
 
 ## Assumptions
 
