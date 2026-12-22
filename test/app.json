@@ -1,0 +1,40 @@
+{
+  "id": "0b8f7c7e-3a55-4a2e-9a0f-5e2d6f1c7b21",
+  "name": "Printed Pair Costing Tests",
+  "publisher": "Timo Schrader",
+  "version": "1.0.0.0",
+  "brief": "Automated tests for Printed Pair Costing.",
+  "description": "Test codeunits for Printed Pair Costing. They create their own accounts, dimensions, farms, purposes and rates.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "6f0f1f5e-7d0b-4c53-9a63-2b6a5f3c9a10",
+      "name": "Printed Pair Costing",
+      "publisher": "Timo Schrader",
+      "version": "1.0.0.0"
+    },
+    {
+      "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",
+      "name": "Library Assert",
+      "publisher": "Microsoft",
+      "version": "27.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50300,
+      "to": 50349
+    }
+  ],
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
