@@ -37,7 +37,7 @@ You need a Business Central sandbox or container on the current version, with a 
 ## Set up
 
 1. Switch to the role **Printed Pair Costing** (My Settings).
-2. With the demo app: choose **Create demo setup** in the simulator. It creates the accounts, the dimensions FARM and PURPOSE, the farms HAM and AUS, the purposes SOLD, MARKETING and R&D, and example rates.
+2. With the demo app: press **Simulate Production** once. The first press creates the accounts, the dimensions FARM and PURPOSE, the farms HAM and AUS, the purposes SOLD, MARKETING and R&D, and example rates.
    Without the demo app: fill in **Costing Setup**, **Print Farms**, **Print Purposes** and **Cost Rates** by hand.
 3. On **Costing Setup**, choose **Schedule Background Job**.
 4. Give the user Core signs in with the permission set **ZF Core API**. It can hand in events and read their status, and nothing else. Give finance **ZF Finance**.
@@ -74,7 +74,9 @@ If a summarized block fails, it is rolled back and its events are processed one 
 
 ## The simulator
 
-The demo app adds a **Simulate Production** button to the role center. A click creates one event, holding it creates more and more. The events go through the same intake code as the API, without the HTTP call. **Process now** starts a background run; the list below it shows pairs per second and SQL statements per pair for the last runs.
+The demo app adds a **Simulate Production** button to the role center. A click creates one event, holding it creates more and more. The events go through the same intake code as the API, without the HTTP call. About 5 % of them are repeats and 3 % have bad content. The first press also creates the example setup if it is missing.
+
+To compare the two ways of posting: hold the button, choose **Process Now** on the role center, switch the granularity on **Costing Setup**, and do the same again. **Last Processing Runs** on the role center shows pairs per second, SQL statements and G/L entries of each run.
 
 ## Tests
 

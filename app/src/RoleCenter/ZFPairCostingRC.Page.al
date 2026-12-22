@@ -14,11 +14,31 @@ page 50108 "ZF Pair Costing RC"
             part(PurposeCost; "ZF Purpose Cost Part")
             {
             }
+            part(LastRuns; "ZF Processing Runs Part")
+            {
+            }
         }
     }
 
     actions
     {
+        area(Processing)
+        {
+            action(ProcessNow)
+            {
+                Caption = 'Process Now';
+                ToolTip = 'Process all new events now, without waiting for the background job.';
+                Image = Start;
+                RunObject = codeunit "ZF Event Processor";
+            }
+            action(PostingSetup)
+            {
+                Caption = 'Costing Setup';
+                ToolTip = 'Switch between detailed and summarized posting, and set up accounts and dimensions.';
+                Image = Setup;
+                RunObject = page "ZF Setup";
+            }
+        }
         area(Embedding)
         {
             action(Events)

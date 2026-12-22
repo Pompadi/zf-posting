@@ -26,6 +26,7 @@ permissionset 50101 "ZF View"
         page "ZF Print Events" = X,
         page "ZF Pair Cost Entries" = X,
         page "ZF Processing Runs" = X,
+        page "ZF Processing Runs Part" = X,
         page "ZF Pair Costing RC" = X,
         page "ZF Activities" = X,
         page "ZF Purpose Cost Part" = X;
