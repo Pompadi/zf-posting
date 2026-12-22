@@ -1,6 +1,6 @@
 # Decisions
 
-> DRAFT written with Claude. To be reworded and confirmed by me before hand-in. Time spent: Few hours.
+Time spent: Few hours.
 
 ## What I prioritised
 
