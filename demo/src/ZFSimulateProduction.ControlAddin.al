@@ -3,12 +3,18 @@ controladdin "ZF Simulate Production"
     Scripts = 'src/addin/simulate.js';
     StartupScript = 'src/addin/startup.js';
     StyleSheets = 'src/addin/simulate.css';
+    // The width follows the column of the role center in both directions. A large
+    // RequestedWidth without HorizontalShrink would make the control stick out over
+    // the neighbouring parts when the column is narrower, for example at a higher zoom.
     RequestedHeight = 500;
     MinimumHeight = 500;
-    RequestedWidth = 900;
-    MinimumWidth = 320;
+    MaximumHeight = 500;
+    RequestedWidth = 300;
+    MinimumWidth = 260;
     VerticalStretch = false;
+    VerticalShrink = false;
     HorizontalStretch = true;
+    HorizontalShrink = true;
 
     /// <summary>The control is loaded and can receive stats.</summary>
     event ControlReady();
