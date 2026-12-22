@@ -1,7 +1,7 @@
 /// <summary>
 /// Creates everything the tests need. Nothing depends on the demo data of the company.
 /// </summary>
-codeunit 50301 "ZF Test Library"
+codeunit 50401 "ZF Test Library"
 {
     var
         SoldAccountTok: Label 'ZFT-COGS', Locked = true;

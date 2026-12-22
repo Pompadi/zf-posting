@@ -1,0 +1,11 @@
+{
+  "eventId": "evt-0003",
+  "pairId": "P-100003",
+  "designId": "D-7781",
+  "size": "42",
+  "farm": "AUS",
+  "purpose": "R&D",
+  "materialGrams": 260.2,
+  "printMinutes": 131,
+  "producedAt": "2026-12-14T09:12:00Z"
+}

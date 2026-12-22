@@ -1,0 +1,39 @@
+{
+  "id": "c4a1d7b2-58e3-4f0a-8b16-9d3e2a7f6c45",
+  "name": "Printed Pair Costing Demo",
+  "publisher": "Timo Schrader",
+  "version": "1.0.0.0",
+  "brief": "Demo tooling for Printed Pair Costing. Not for production.",
+  "description": "Adds a production simulator to the role center and creates example setup. It exists so that the load generator never ships with the production app.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "6f0f1f5e-7d0b-4c53-9a63-2b6a5f3c9a10",
+      "name": "Printed Pair Costing",
+      "publisher": "Timo Schrader",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50350,
+      "to": 50399
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

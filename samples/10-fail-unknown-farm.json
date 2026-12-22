@@ -1,0 +1,11 @@
+{
+  "eventId": "evt-0010",
+  "pairId": "P-100010",
+  "designId": "D-7781",
+  "size": "42",
+  "farm": "MUC",
+  "purpose": "Sold",
+  "materialGrams": 245.5,
+  "printMinutes": 118,
+  "producedAt": "2026-12-14T09:12:00Z"
+}

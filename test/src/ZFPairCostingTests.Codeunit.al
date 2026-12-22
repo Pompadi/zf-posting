@@ -1,4 +1,4 @@
-codeunit 50300 "ZF Pair Costing Tests"
+codeunit 50400 "ZF Pair Costing Tests"
 {
     Subtype = Test;
     TestPermissions = Disabled;

@@ -1,0 +1,11 @@
+{
+  "eventId": "evt-0016",
+  "pairId": "P-100001",
+  "designId": "D-7781",
+  "size": "42",
+  "farm": "HAM",
+  "purpose": "Marketing",
+  "materialGrams": 245.5,
+  "printMinutes": 118,
+  "producedAt": "2026-12-14T09:12:00Z"
+}
